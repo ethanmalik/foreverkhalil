@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethan x Khalil - Love Letter</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f5f0e5 url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%239C92AC' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+            color: #3a2c2a;
+            line-height: 1.7;
+            min-height: 100vh;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+        }
+        
+        .newspaper-container {
+            max-width: 1000px;
+            width: 100%;
+            background: #fffaf0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 50px rgba(0, 0, 0, 0.15);
+            position: relative;
+            border: 1px solid #d4c9bc;
+            padding: 15px;
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            grid-gap: 20px;
+            transform: rotate(0.5deg);
+        }
+        
+        .newspaper-header {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 20px 0;
+            border-bottom: 3px double #c4a586;
+            margin-bottom: 25px;
+            position: relative;
+        }
+        
+        .newspaper-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            color: #8b0000;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 0px rgba(0,0,0,0.1);
+        }
+        
+        .newspaper-subtitle {
+            font-size: 1.2rem;
+            color: #5c3d2e;
+            font-weight: 500;
+            font-style: italic;
+        }
+        
+        .date-line {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 0.9rem;
+            color: #7d5a50;
+        }
+        
+        .main-content {
+            grid-column: 1;
+            position: relative;
+            padding: 15px;
+            border-right: 1px dashed #c4a586;
+        }
+        
+        .headline {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            color: #8b0000;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            text-align: center;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #c4a586;
+        }
+        
+        .byline {
+            text-align: center;
+            font-style: italic;
+            color: #7d5a50;
+            margin-bottom: 30px;
+        }
+        
+        .letter-content {
+            font-size: 1.1rem;
+            column-count: 2;
+            column-gap: 40px;
+            column-rule: 1px dashed #c4a586;
+            margin-bottom: 40px;
+        }
+        
+        .letter-content p {
+            margin-bottom: 20px;
+            text-align: justify;
+            hyphens: auto;
+        }
+        
+        .drop-cap::first-letter {
+            font-family: 'Dancing Script', cursive;
+            font-size: 4.5rem;
+            float: left;
+            line-height: 0.8;
+            padding-right: 8px;
+            color: #8b0000;
+        }
+        
+        .signature {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            text-align: right;
+            color: #8b0000;
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px dashed #c4a586;
+        }
+        
+        .highlight {
+            background: linear-gradient(120deg, rgba(255,182,193,0.3) 0%, rgba(255,182,193,0) 100%);
+            padding: 0 5px;
+            border-radius: 3px;
+        }
+        
+        .emphasis {
+            color: #8b0000;
+            font-weight: 600;
+        }
+        
+        .capital {
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+            color: #8b0000;
+            font-size: 1.2rem;
+        }
+        
+        .playful {
+            display: inline-block;
+            transform: rotate(-3deg);
+            font-style: italic;
+            color: #7d5a50;
+            background: #f8f0e5;
+            padding: 2px 8px;
+            border: 1px dashed #c4a586;
+        }
+        
+        .gallery-section {
+            margin: 40px 0;
+            padding: 20px;
+            background: #f8f0e5;
+            border: 1px solid #d4c9bc;
+            border-radius: 5px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .gallery-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            color: #8b0000;
+            text-align: center;
+            margin-bottom: 25px;
+            position: relative;
+        }
+        
+        .gallery-title::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(to right, #f8f0e5, #8b0000, #f8f0e5);
+            border-radius: 3px;
+        }
+        
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+        
+        .photo-frame {
+            height: 250px;
+            border-radius: 5px;
+            overflow: hidden;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: all 0.4s ease;
+            cursor: pointer;
+            border: 3px solid #fff;
+            outline: 1px solid #d4c9bc;
+        }
+        
+        .photo-frame:hover {
+            transform: translateY(-5px) rotate(1deg);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            z-index: 2;
+        }
+        
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        
+        .photo-frame:hover img {
+            transform: scale(1.1);
+        }
+        
+        .photo-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(139, 0, 0, 0.8);
+            padding: 8px;
+            text-align: center;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: white;
+            transform: translateY(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .photo-frame:hover .photo-caption {
+            transform: translateY(0);
+        }
+        
+        .sidebar {
+            padding: 15px;
+        }
+        
+        .sidebar-box {
+            background: #f8f0e5;
+            border: 1px solid #d4c9bc;
+            border-radius: 5px;
+            padding: 20px;
+            margin-bottom: 25px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .sidebar-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            color: #8b0000;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 1px dashed #c4a586;
+        }
+        
+        .memory-counter {
+            text-align: center;
+            font-size: 1.1rem;
+            color: #5c3d2e;
+            margin: 20px 0;
+        }
+        
+        .counter-number {
+            display: inline-block;
+            min-width: 80px;
+            padding: 10px 15px;
+            background: #8b0000;
+            border-radius: 50px;
+            font-weight: 600;
+            color: white;
+            box-shadow: 0 3px 10px rgba(139, 0, 0, 0.2);
+            font-size: 1.5rem;
+        }
+        
+        .memory-text {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8rem;
+            margin-top: 10px;
+            color: #8b0000;
+        }
+        
+        .music-player {
+            padding: 15px;
+            background: rgba(139, 0, 0, 0.05);
+            border-radius: 5px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        
+        .player-title {
+            font-size: 1.2rem;
+            color: #8b0000;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .player-controls {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .play-btn {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background: #8b0000;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(139, 0, 0, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .play-btn:hover {
+            transform: scale(1.1);
+            background: #5c0000;
+        }
+        
+        .volume-slider {
+            width: 80px;
+            -webkit-appearance: none;
+            height: 6px;
+            border-radius: 5px;
+            background: #d4c9bc;
+            outline: none;
+        }
+        
+        .volume-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: #8b0000;
+            cursor: pointer;
+        }
+        
+        .stamp {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 100px;
+            height: 100px;
+            background: rgba(139, 0, 0, 0.1);
+            border: 2px dashed #8b0000;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transform: rotate(15deg);
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.2rem;
+            color: #8b0000;
+            opacity: 0.8;
+        }
+        
+        .scroll-down {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: #8b0000;
+            font-size: 0.9rem;
+            cursor: pointer;
+            z-index: 10;
+            animation: bounce 2s infinite;
+        }
+        
+        .scroll-down i {
+            font-size: 2rem;
+            margin-bottom: 5px;
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0) translateX(-50%);}
+            40% {transform: translateY(-20px) translateX(-50%);}
+            60% {transform: translateY(-10px) translateX(-50%);}
+        }
+        
+        .footer {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 20px;
+            background: rgba(139, 0, 0, 0.05);
+            color: #5c3d2e;
+            font-size: 0.9rem;
+            border-top: 1px solid #d4c9bc;
+            margin-top: 20px;
+            position: relative;
+        }
+        
+        .hearts {
+            color: #8b0000;
+            margin: 0 3px;
+        }
+        
+        .newspaper-border {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+        }
+        
+        .border-corner {
+            position: absolute;
+            width: 50px;
+            height: 50px;
+        }
+        
+        .border-tl {
+            top: 10px;
+            left: 10px;
+            border-top: 2px solid #8b0000;
+            border-left: 2px solid #8b0000;
+        }
+        
+        .border-tr {
+            top: 10px;
+            right: 10px;
+            border-top: 2px solid #8b0000;
+            border-right: 2px solid #8b0000;
+        }
+        
+        .border-bl {
+            bottom: 10px;
+            left: 10px;
+            border-bottom: 2px solid #8b0000;
+            border-left: 2px solid #8b0000;
+        }
+        
+        .border-br {
+            bottom: 10px;
+            right: 10px;
+            border-bottom: 2px solid #8b0000;
+            border-right: 2px solid #8b0000;
+        }
+        
+        .tape {
+            position: absolute;
+            width: 60px;
+            height: 25px;
+            background: rgba(255, 255, 255, 0.7);
+            transform: rotate(-20deg);
+            top: -12px;
+            left: 50%;
+            margin-left: -30px;
+            z-index: 1;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.7rem;
+            color: #8b0000;
+            font-weight: bold;
+        }
+        
+        @media (max-width: 900px) {
+            .newspaper-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .main-content {
+                border-right: none;
+                border-bottom: 1px dashed #c4a586;
+                padding-bottom: 30px;
+            }
+            
+            .gallery-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .letter-content {
+                column-count: 1;
+            }
+        }
+        
+        @media (max-width: 600px) {
+            .newspaper-title {
+                font-size: 2.8rem;
+            }
+            
+            .headline {
+                font-size: 2.2rem;
+            }
+            
+            .gallery-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .photo-frame {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="newspaper-container">
+        <div class="newspaper-border">
+            <div class="border-corner border-tl"></div>
+            <div class="border-corner border-tr"></div>
+            <div class="border-corner border-bl"></div>
+            <div class="border-corner border-br"></div>
+        </div>
+        
+        <div class="newspaper-header">
+            <div class="date-line">August 2025</div>
+            <h1 class="newspaper-title">Ethan x Khalil</h1>
+            <p class="newspaper-subtitle">I love you, Khalil</p>
+        </div>
+        
+        <div class="main-content">
+            <div class="tape">LOVEBIRDS</div>
+            <h2 class="headline">Couple of The Year<br>For Khalil</h2>
+            <p class="byline">Ditulis dengan penuh cinta oleh Ethan Malik</p>
+            
+            <div class="letter-content">
+                <p class="drop-cap"><span class="capital">Khalil</span>, nama yang selalu saya ucapkan setiap saat.</p>
+                
+                <p>Terima kasih karena telah menjadi wanita yang penuh dengan cinta dan kebaikan <span class="playful">I love you</span></p>
+                
+                <p class="emphasis"><span class="capital">Setiap doa yang kamu berikan selalu membuat saya berdebar</span> dan penuh senyuman <span class="capital">sudah seperti orang gila</span> mungkin memang gila. Karenamu.</p>
+                
+                <p>Banyak hal yang baru saya temukan saat bersama kamu</p>
+                
+                <p>Sekarang rasanya menonton Jadoo akan menjadi salah satu rutinitas saya sebelum tidur<span class="highlight"> dan terimakasih</span> untuk lagu yang kamu berikan, lagu yang membuatmu terpikirkan akan saya.</p>
+                
+                <p><span class="capital">Khalil, Khalil, Khalil</span>.</p>
+                
+                <p><span class="capital">Pengen peluk kamu sekarang</span>, pengen banget....</p>
+                
+                <p>Setiap detik bersamamu terasa seperti mimpi indah saat bersama kamu. Terutama saat kamu dengan excited membalas pesan-pesan saya <span class="highlight">lucu</span>... semuanya sempurna.</p>
+                
+                <p>Saya sangat bersyukur setiap hari bisa mengenalmu lebih dalam. Kamu mengajari saya  ketulusan, dan cinta tanpa syarat. Terima kasih sudah menjadi <span class="emphasis">teman</span>, <span class="emphasis">kekasih</span>, dan <span class="emphasis">tempat pulang</span> untuk saya.</p>
+                
+                <p>Mungkin saya tak selalu pandai merangkai kata, tapi percayalah, setiap kata dalam surat ini keluar dari relung hati terdalam saya. Saya mencintai kamu, Khalil, lebih dari apapun, lebih dari yang bisa diungkapkan kata-kata.</p>
+            </div>
+            
+            <div class="signature">
+                Yours,<br>
+                Ethan
+            </div>
+            
+            <div class="gallery-section">
+                <div class="tape">US</div>
+                <h3 class="gallery-title">Our memories</h3>
+                
+                <div class="gallery-container">
+                    <div class="photo-frame">
+                        <img src="https://s14.gifyu.com/images/bNItD.jpg" alt="Kenangan pertama">
+                        <div class="photo-caption">Kenangan Indah</div>
+                    </div>
+                    
+                    <div class="photo-frame">
+                        <img src="https://s14.gifyu.com/images/bNIto.png" alt="Kenangan romantis">
+                        <div class="photo-caption">Momen Spesial</div>
+                    </div>
+                    
+                    <div class="photo-frame">
+                        <img src="https://s14.gifyu.com/images/bNIt5.jpg" alt="Petualangan bersama">
+                        <div class="photo-caption">Bersama Selamanya</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="sidebar">
+            <div class="sidebar-box">
+                <div class="tape">US</div>
+                <h3 class="sidebar-title">Hanya kita yang tahu</h3>
+                <ul style="list-style-type: none;">
+                    <li style="padding: 8px 0; border-bottom: 1px dashed #d4c9bc;">
+                        <i class="fas fa-heart" style="color: #8b0000; margin-right: 10px;"></i>
+                        Jadoo
+                    </li>
+                    <li style="padding: 8px 0; border-bottom: 1px dashed #d4c9bc;">
+                        <i class="fas fa-heart" style="color: #8b0000; margin-right: 10px;"></i>
+                        Gordon Ramsay
+                    </li>
+                    <li style="padding: 8px 0; border-bottom: 1px dashed #d4c9bc;">
+                        <i class="fas fa-heart" style="color: #8b0000; margin-right: 10px;"></i>
+                        Murid kesayangan
+                    </li>
+                    <li style="padding: 8px 0;">
+                        <i class="fas fa-heart" style="color: #8b0000; margin-right: 10px;"></i>
+                        Rumah eyang
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="sidebar-box">
+                <div class="tape">For you</div>
+                <h3 class="sidebar-title">Khalil</h3>
+                <p style="font-style: italic; text-align: center; padding: 15px; background: rgba(139, 0, 0, 0.05); border-radius: 5px;">
+                    "I love you so much, 
+                    thank you for always be an amazing person
+                    I admire you, Khalil."
+                </p>
+            </div>
+            
+            <div class="sidebar-box">
+                <div class="tape">MUSIC</div>
+                <h3 class="sidebar-title">Song that remind me of you</h3>
+                <div class="music-player">
+                    <div class="player-title">
+                        <i class="fas fa-music"></i> Klik to play
+                    </div>
+                    <div class="player-controls">
+                        <i class="fas fa-step-backward"></i>
+                        <div class="play-btn" id="playBtn">
+                            <i class="fas fa-pause" id="playIcon"></i>
+                        </div>
+                        <i class="fas fa-step-forward"></i>
+                        <input type="range" min="0" max="100" value="80" class="volume-slider" id="volumeSlider">
+                        <i class="fas fa-volume-up"></i>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="stamp">
+                SPECIAL EDITION
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Made <i class="fas fa-heart hearts"></i> with love | I love you Khalil</p>
+        </div>
+    </div>
+    
+    <audio id="bgMusic" loop>
+        <source src="https://audio.jukehost.co.uk/TCoHXZZ8gpSCeRQASWS8HsmasJ6hdpWu" type="audio/mpeg">
+    </audio>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Music player functionality
+            const bgMusic = document.getElementById('bgMusic');
+            const playBtn = document.getElementById('playBtn');
+            const playIcon = document.getElementById('playIcon');
+            const volumeSlider = document.getElementById('volumeSlider');
+            
+            // Set volume
+            bgMusic.volume = volumeSlider.value / 100;
+            
+            // Auto play music
+            bgMusic.play().catch(e => {
+                console.log("Autoplay prevented, showing play button");
+            });
+            
+            // Play/Pause button
+            playBtn.addEventListener('click', function() {
+                if (bgMusic.paused) {
+                    bgMusic.play();
+                    playIcon.classList.remove('fa-play');
+                    playIcon.classList.add('fa-pause');
+                    playBtn.style.backgroundColor = '#8b0000';
+                } else {
+                    bgMusic.pause();
+                    playIcon.classList.remove('fa-pause');
+                    playIcon.classList.add('fa-play');
+                    playBtn.style.backgroundColor = '#8b0000';
+                }
+            });
+            
+            // Volume control
+            volumeSlider.addEventListener('input', function() {
+                bgMusic.volume = this.value / 100;
+            });
+            
+            // Photo hover effect
+            const photoFrames = document.querySelectorAll('.photo-frame');
+            photoFrames.forEach(frame => {
+                frame.addEventListener('mouseenter', () => {
+                    frame.querySelector('img').style.transform = 'scale(1.1)';
+                    if(frame.querySelector('.photo-caption')) {
+                        frame.querySelector('.photo-caption').style.transform = 'translateY(0)';
+                    }
+                });
+                
+                frame.addEventListener('mouseleave', () => {
+                    frame.querySelector('img').style.transform = 'scale(1)';
+                    if(frame.querySelector('.photo-caption')) {
+                        frame.querySelector('.photo-caption').style.transform = 'translateY(100%)';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
